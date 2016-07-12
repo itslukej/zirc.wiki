@@ -35,11 +35,11 @@ quit(message)
 
 send(raw)
 
-unban(self, channel, nick)
+unban(channel, nick)
 
-unquiet(self, channel, nick)
+unquiet(channel, nick)
 
-unvoice(self, channel, nick)
+unvoice(channel, nick)
 
-voice(self, channel, nick)
+voice(channel, nick)
 ```
