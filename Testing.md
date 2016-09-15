@@ -1,4 +1,5 @@
 If you wish to test your bot offline, you can use the TestCase class:
+
 **Please note:** that the nickname used for the bot **while testing** is hardcoded as `zIRC-test`
 ```python
 from zirc.test import TestCase
