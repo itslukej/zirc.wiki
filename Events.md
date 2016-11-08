@@ -5,6 +5,7 @@ text_type: PRIVMSG
 source: BWBellairs!~bwbellair@botters/BWBellairs
 target: #ezzybot
 arguments: ['Andromeda > potatoes > moo > life']
+tags: []
 raw: :BWBellairs!~bwbellair@botters/BWBellairs PRIVMSG #ezzybot :Andromeda > potatoes > moo > life
 ```
 
