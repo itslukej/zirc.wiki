@@ -11,7 +11,7 @@ deop(channel, nick)
 
 invite(chan, user)
 
-join(chan)
+join(chan, key="channel key")
 
 kick(channel, user, message)
 
@@ -32,6 +32,8 @@ ping()
 quiet(channel, nick)
 
 quit(message)
+
+remove(channel, nick, message)
 
 send(raw)
 
