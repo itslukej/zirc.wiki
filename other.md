@@ -1,4 +1,4 @@
-#fifo
+# fifo
 
 Creating a fifo (first in first out) for your IRC socket:
 
